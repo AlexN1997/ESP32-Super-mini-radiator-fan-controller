@@ -11,7 +11,12 @@ ESP32 Super mini radiator fan controller
 [design-rules-check.json](https://github.com/user-attachments/files/36026718/design-rules-check.json)</br>
 [bom-jlcpcb.csv](https://github.com/user-attachments/files/36026717/bom-jlcpcb.csv)</br>
 [bom.csv](https://github.com/user-attachments/files/36026716/bom.csv)</br>
-[assembly-top.pdf](https://github.com/user-attachments/files/36026715/assembly-top.pdf)</br></br></br></br>
+[assembly-top.pdf](https://github.com/user-attachments/files/36026715/assembly-top.pdf)</br>
+[esphome-radiator-fans.yaml](https://github.com/user-attachments/files/36027165/esphome-radiator-fans.yaml)
+
+
+
+</br></br></br>
 
 input 12VDC (5VDC to ESP32)</br>
 2 Temperature sensors (3 terminal)</br>
